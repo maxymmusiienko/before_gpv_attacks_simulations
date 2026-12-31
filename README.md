@@ -25,7 +25,7 @@ This repository accompanies the blog post on the parallelepiped attack and the G
 2. Install Python dependencies and plot the results:
    ```bash
    pip install -r requirements.txt
-   python scripts/<plot_script>.py
+   python scripts/plot_ggh_pk_leak.py
    ```
 
 ## References
